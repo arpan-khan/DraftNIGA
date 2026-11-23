@@ -1,0 +1,2829 @@
+{
+  "schema": "mlbb-tierlist-export-v1",
+  "meta": {
+    "generatedAt": "2026-11-18T01:58:24.908Z",
+    "finalVerdict": true,
+    "id": "yxhvznvadyyh1",
+    "patch": "2.2.16",
+    "date": "2026-11-01",
+    "source": "tierlist_reference/yxhvznvadyyh1.png",
+    "scannedAt": "2026-11-17T04:00:34.235Z",
+    "reviewedAt": "2026-11-18T01:58:24.730Z",
+    "rule": "newest reviewed tier list is authoritative; older lists are context only",
+    "counts": {
+      "placements": 214,
+      "heroes": 133,
+      "lanes": 5,
+      "tiers": 6
+    }
+  },
+  "tiers": [
+    {
+      "rank": 0,
+      "name": "BEST"
+    },
+    {
+      "rank": 1,
+      "name": "GREAT"
+    },
+    {
+      "rank": 2,
+      "name": "VERY GOOD"
+    },
+    {
+      "rank": 3,
+      "name": "GOOD"
+    },
+    {
+      "rank": 4,
+      "name": "SOLID"
+    },
+    {
+      "rank": 5,
+      "name": "SITUATIONAL"
+    }
+  ],
+  "lanes": [
+    {
+      "laneId": 1,
+      "name": "EXP Lane",
+      "tiers": [
+        {
+          "rank": 0,
+          "tier": "BEST",
+          "heroes": [
+            {
+              "heroId": 81,
+              "name": "Esmeralda"
+            }
+          ]
+        },
+        {
+          "rank": 1,
+          "tier": "GREAT",
+          "heroes": [
+            {
+              "heroId": 59,
+              "name": "Uranus"
+            },
+            {
+              "heroId": 4,
+              "name": "Alice"
+            },
+            {
+              "heroId": 22,
+              "name": "Freya"
+            },
+            {
+              "heroId": 99,
+              "name": "Barats"
+            },
+            {
+              "heroId": 128,
+              "name": "Kalea"
+            },
+            {
+              "heroId": 108,
+              "name": "Aulus"
+            },
+            {
+              "heroId": 103,
+              "name": "Paquito"
+            },
+            {
+              "heroId": 127,
+              "name": "Lukas"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "tier": "VERY GOOD",
+          "heroes": [
+            {
+              "heroId": 120,
+              "name": "Arlott"
+            },
+            {
+              "heroId": 93,
+              "name": "Atlas"
+            },
+            {
+              "heroId": 19,
+              "name": "Minotaur"
+            },
+            {
+              "heroId": 123,
+              "name": "Cici"
+            },
+            {
+              "heroId": 82,
+              "name": "Terizla"
+            },
+            {
+              "heroId": 88,
+              "name": "Masha"
+            },
+            {
+              "heroId": 37,
+              "name": "Lapu-Lapu"
+            },
+            {
+              "heroId": 72,
+              "name": "Thamuz"
+            },
+            {
+              "heroId": 95,
+              "name": "Yu Zhong"
+            },
+            {
+              "heroId": 106,
+              "name": "Phoveus"
+            },
+            {
+              "heroId": 131,
+              "name": "Sora"
+            },
+            {
+              "heroId": 104,
+              "name": "Gloo"
+            },
+            {
+              "heroId": 49,
+              "name": "Hylos"
+            },
+            {
+              "heroId": 92,
+              "name": "Carmilla"
+            },
+            {
+              "heroId": 85,
+              "name": "Dyrroth"
+            },
+            {
+              "heroId": 29,
+              "name": "Ruby"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "tier": "GOOD",
+          "heroes": [
+            {
+              "heroId": 70,
+              "name": "Belerick"
+            },
+            {
+              "heroId": 97,
+              "name": "Benedetta"
+            },
+            {
+              "heroId": 111,
+              "name": "Edith"
+            },
+            {
+              "heroId": 28,
+              "name": "Alpha"
+            },
+            {
+              "heroId": 80,
+              "name": "Guinevere"
+            },
+            {
+              "heroId": 9,
+              "name": "Akai"
+            },
+            {
+              "heroId": 26,
+              "name": "Chou"
+            },
+            {
+              "heroId": 118,
+              "name": "Joy"
+            },
+            {
+              "heroId": 110,
+              "name": "Valentina"
+            },
+            {
+              "heroId": 116,
+              "name": "Julian"
+            },
+            {
+              "heroId": 77,
+              "name": "Badang"
+            },
+            {
+              "heroId": 98,
+              "name": "Khaleed"
+            },
+            {
+              "heroId": 35,
+              "name": "Hilda"
+            },
+            {
+              "heroId": 83,
+              "name": "X.Borg"
+            },
+            {
+              "heroId": 2,
+              "name": "Balmond"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "tier": "SOLID",
+          "heroes": [
+            {
+              "heroId": 64,
+              "name": "Aldous"
+            },
+            {
+              "heroId": 78,
+              "name": "Khufra"
+            },
+            {
+              "heroId": 41,
+              "name": "Gatotkaca"
+            },
+            {
+              "heroId": 27,
+              "name": "Sun"
+            },
+            {
+              "heroId": 58,
+              "name": "Martis"
+            },
+            {
+              "heroId": 113,
+              "name": "Yin"
+            },
+            {
+              "heroId": 54,
+              "name": "Jawhead"
+            },
+            {
+              "heroId": 87,
+              "name": "Baxia"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "tier": "SITUATIONAL",
+          "heroes": [
+            {
+              "heroId": 74,
+              "name": "Minsitthar"
+            },
+            {
+              "heroId": 45,
+              "name": "Argus"
+            },
+            {
+              "heroId": 90,
+              "name": "Silvanna"
+            },
+            {
+              "heroId": 16,
+              "name": "Zilong"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "laneId": 4,
+      "name": "Jungle",
+      "tiers": [
+        {
+          "rank": 0,
+          "tier": "BEST",
+          "heroes": [
+            {
+              "heroId": 133,
+              "name": "Hirara"
+            },
+            {
+              "heroId": 122,
+              "name": "Nolan"
+            },
+            {
+              "heroId": 108,
+              "name": "Aulus"
+            }
+          ]
+        },
+        {
+          "rank": 1,
+          "tier": "GREAT",
+          "heroes": [
+            {
+              "heroId": 17,
+              "name": "Fanny"
+            },
+            {
+              "heroId": 103,
+              "name": "Paquito"
+            },
+            {
+              "heroId": 126,
+              "name": "Suyou"
+            },
+            {
+              "heroId": 4,
+              "name": "Alice"
+            },
+            {
+              "heroId": 28,
+              "name": "Alpha"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "tier": "VERY GOOD",
+          "heroes": [
+            {
+              "heroId": 80,
+              "name": "Guinevere"
+            },
+            {
+              "heroId": 30,
+              "name": "Yi Sun-shin"
+            },
+            {
+              "heroId": 67,
+              "name": "Leomord"
+            },
+            {
+              "heroId": 3,
+              "name": "Saber"
+            },
+            {
+              "heroId": 109,
+              "name": "Aamon"
+            },
+            {
+              "heroId": 21,
+              "name": "Hayabusa"
+            },
+            {
+              "heroId": 69,
+              "name": "Hanzo"
+            },
+            {
+              "heroId": 84,
+              "name": "Ling"
+            },
+            {
+              "heroId": 42,
+              "name": "Harley"
+            },
+            {
+              "heroId": 117,
+              "name": "Fredrinn"
+            },
+            {
+              "heroId": 127,
+              "name": "Lukas"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "tier": "GOOD",
+          "heroes": [
+            {
+              "heroId": 47,
+              "name": "Lancelot"
+            },
+            {
+              "heroId": 118,
+              "name": "Joy"
+            },
+            {
+              "heroId": 87,
+              "name": "Baxia"
+            },
+            {
+              "heroId": 99,
+              "name": "Barats"
+            },
+            {
+              "heroId": 2,
+              "name": "Balmond"
+            },
+            {
+              "heroId": 9,
+              "name": "Akai"
+            },
+            {
+              "heroId": 72,
+              "name": "Thamuz"
+            },
+            {
+              "heroId": 11,
+              "name": "Bane"
+            },
+            {
+              "heroId": 33,
+              "name": "Cyclops"
+            },
+            {
+              "heroId": 92,
+              "name": "Carmilla"
+            },
+            {
+              "heroId": 39,
+              "name": "Roger"
+            },
+            {
+              "heroId": 22,
+              "name": "Freya"
+            },
+            {
+              "heroId": 83,
+              "name": "X.Borg"
+            },
+            {
+              "heroId": 85,
+              "name": "Dyrroth"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "tier": "SOLID",
+          "heroes": [
+            {
+              "heroId": 56,
+              "name": "Gusion"
+            },
+            {
+              "heroId": 63,
+              "name": "Selena"
+            },
+            {
+              "heroId": 24,
+              "name": "Natalia"
+            },
+            {
+              "heroId": 73,
+              "name": "Harith",
+              "corrected": true
+            },
+            {
+              "heroId": 27,
+              "name": "Sun"
+            },
+            {
+              "heroId": 8,
+              "name": "Karina"
+            },
+            {
+              "heroId": 116,
+              "name": "Julian"
+            },
+            {
+              "heroId": 7,
+              "name": "Alucard"
+            },
+            {
+              "heroId": 94,
+              "name": "Popol and Kupa"
+            },
+            {
+              "heroId": 113,
+              "name": "Yin"
+            },
+            {
+              "heroId": 51,
+              "name": "Helcurt"
+            },
+            {
+              "heroId": 58,
+              "name": "Martis"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "tier": "SITUATIONAL",
+          "heroes": [
+            {
+              "heroId": 50,
+              "name": "Zhask"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "laneId": 2,
+      "name": "Mid Lane",
+      "tiers": [
+        {
+          "rank": 0,
+          "tier": "BEST",
+          "heroes": [
+            {
+              "heroId": 125,
+              "name": "Zhuxin"
+            },
+            {
+              "heroId": 71,
+              "name": "Kimmy"
+            }
+          ]
+        },
+        {
+          "rank": 1,
+          "tier": "GREAT",
+          "heroes": [
+            {
+              "heroId": 15,
+              "name": "Eudora"
+            },
+            {
+              "heroId": 86,
+              "name": "Lylia"
+            },
+            {
+              "heroId": 91,
+              "name": "Cecilion"
+            },
+            {
+              "heroId": 110,
+              "name": "Valentina"
+            },
+            {
+              "heroId": 57,
+              "name": "Valir"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "tier": "VERY GOOD",
+          "heroes": [
+            {
+              "heroId": 63,
+              "name": "Selena"
+            },
+            {
+              "heroId": 25,
+              "name": "Kagura"
+            },
+            {
+              "heroId": 101,
+              "name": "Yve"
+            },
+            {
+              "heroId": 23,
+              "name": "Gord"
+            },
+            {
+              "heroId": 129,
+              "name": "Zetian"
+            },
+            {
+              "heroId": 96,
+              "name": "Luo Yi"
+            },
+            {
+              "heroId": 119,
+              "name": "Novaria"
+            },
+            {
+              "heroId": 52,
+              "name": "Pharsa"
+            },
+            {
+              "heroId": 38,
+              "name": "Vexana"
+            },
+            {
+              "heroId": 14,
+              "name": "Rafaela"
+            },
+            {
+              "heroId": 75,
+              "name": "Kadita"
+            },
+            {
+              "heroId": 76,
+              "name": "Faramis"
+            },
+            {
+              "heroId": 46,
+              "name": "Odette"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "tier": "GOOD",
+          "heroes": [
+            {
+              "heroId": 115,
+              "name": "Xavier"
+            },
+            {
+              "heroId": 66,
+              "name": "Vale"
+            },
+            {
+              "heroId": 36,
+              "name": "Aurora"
+            },
+            {
+              "heroId": 68,
+              "name": "Lunox"
+            },
+            {
+              "heroId": 42,
+              "name": "Harley"
+            },
+            {
+              "heroId": 55,
+              "name": "Angela"
+            },
+            {
+              "heroId": 33,
+              "name": "Cyclops"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "tier": "SOLID",
+          "heroes": [
+            {
+              "heroId": 26,
+              "name": "Chou"
+            },
+            {
+              "heroId": 56,
+              "name": "Gusion"
+            },
+            {
+              "heroId": 105,
+              "name": "Beatrix"
+            },
+            {
+              "heroId": 61,
+              "name": "Chang'e"
+            },
+            {
+              "heroId": 5,
+              "name": "Nana"
+            },
+            {
+              "heroId": 11,
+              "name": "Bane"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "tier": "SITUATIONAL",
+          "heroes": [
+            {
+              "heroId": 50,
+              "name": "Zhask"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "laneId": 5,
+      "name": "Gold Lane",
+      "tiers": [
+        {
+          "rank": 0,
+          "tier": "BEST",
+          "heroes": [
+            {
+              "heroId": 22,
+              "name": "Freya"
+            }
+          ]
+        },
+        {
+          "rank": 1,
+          "tier": "GREAT",
+          "heroes": [
+            {
+              "heroId": 130,
+              "name": "Obsidia"
+            },
+            {
+              "heroId": 103,
+              "name": "Paquito"
+            },
+            {
+              "heroId": 123,
+              "name": "Cici"
+            },
+            {
+              "heroId": 65,
+              "name": "Claude"
+            },
+            {
+              "heroId": 26,
+              "name": "Chou"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "tier": "VERY GOOD",
+          "heroes": [
+            {
+              "heroId": 108,
+              "name": "Aulus"
+            },
+            {
+              "heroId": 31,
+              "name": "Moskov"
+            },
+            {
+              "heroId": 13,
+              "name": "Clint"
+            },
+            {
+              "heroId": 12,
+              "name": "Bruno"
+            },
+            {
+              "heroId": 1,
+              "name": "Miya"
+            },
+            {
+              "heroId": 81,
+              "name": "Esmeralda"
+            },
+            {
+              "heroId": 73,
+              "name": "Harith"
+            },
+            {
+              "heroId": 105,
+              "name": "Beatrix"
+            },
+            {
+              "heroId": 71,
+              "name": "Kimmy"
+            },
+            {
+              "heroId": 114,
+              "name": "Melissa"
+            },
+            {
+              "heroId": 100,
+              "name": "Brody"
+            },
+            {
+              "heroId": 121,
+              "name": "Ixia"
+            },
+            {
+              "heroId": 79,
+              "name": "Granger"
+            },
+            {
+              "heroId": 60,
+              "name": "Hanabi"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "tier": "GOOD",
+          "heroes": [
+            {
+              "heroId": 107,
+              "name": "Natan"
+            },
+            {
+              "heroId": 74,
+              "name": "Minsitthar"
+            },
+            {
+              "heroId": 40,
+              "name": "Karrie"
+            },
+            {
+              "heroId": 97,
+              "name": "Benedetta"
+            },
+            {
+              "heroId": 27,
+              "name": "Sun"
+            },
+            {
+              "heroId": 53,
+              "name": "Lesley"
+            },
+            {
+              "heroId": 43,
+              "name": "Irithel"
+            },
+            {
+              "heroId": 131,
+              "name": "Sora"
+            },
+            {
+              "heroId": 29,
+              "name": "Ruby"
+            },
+            {
+              "heroId": 127,
+              "name": "Lukas"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "tier": "SOLID",
+          "heroes": [
+            {
+              "heroId": 80,
+              "name": "Guinevere"
+            },
+            {
+              "heroId": 68,
+              "name": "Lunox"
+            },
+            {
+              "heroId": 39,
+              "name": "Roger"
+            },
+            {
+              "heroId": 94,
+              "name": "Popol and Kupa"
+            },
+            {
+              "heroId": 18,
+              "name": "Layla"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "tier": "SITUATIONAL",
+          "heroes": [
+            {
+              "heroId": 89,
+              "name": "Wanwan"
+            },
+            {
+              "heroId": 45,
+              "name": "Argus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "laneId": 3,
+      "name": "Roam",
+      "tiers": [
+        {
+          "rank": 0,
+          "tier": "BEST",
+          "heroes": [
+            {
+              "heroId": 132,
+              "name": "Marcel"
+            },
+            {
+              "heroId": 128,
+              "name": "Kalea"
+            },
+            {
+              "heroId": 88,
+              "name": "Masha"
+            },
+            {
+              "heroId": 93,
+              "name": "Atlas"
+            }
+          ]
+        },
+        {
+          "rank": 1,
+          "tier": "GREAT",
+          "heroes": [
+            {
+              "heroId": 102,
+              "name": "Mathilda"
+            },
+            {
+              "heroId": 41,
+              "name": "Gatotkaca"
+            },
+            {
+              "heroId": 14,
+              "name": "Rafaela"
+            },
+            {
+              "heroId": 92,
+              "name": "Carmilla"
+            },
+            {
+              "heroId": 49,
+              "name": "Hylos"
+            },
+            {
+              "heroId": 104,
+              "name": "Gloo"
+            },
+            {
+              "heroId": 62,
+              "name": "Kaja"
+            },
+            {
+              "heroId": 19,
+              "name": "Minotaur"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "tier": "VERY GOOD",
+          "heroes": [
+            {
+              "heroId": 78,
+              "name": "Khufra"
+            },
+            {
+              "heroId": 124,
+              "name": "Chip"
+            },
+            {
+              "heroId": 77,
+              "name": "Badang"
+            },
+            {
+              "heroId": 98,
+              "name": "Khaleed"
+            },
+            {
+              "heroId": 44,
+              "name": "Grock"
+            },
+            {
+              "heroId": 35,
+              "name": "Hilda"
+            },
+            {
+              "heroId": 26,
+              "name": "Chou"
+            },
+            {
+              "heroId": 70,
+              "name": "Belerick"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "tier": "GOOD",
+          "heroes": [
+            {
+              "heroId": 10,
+              "name": "Franco"
+            },
+            {
+              "heroId": 63,
+              "name": "Selena"
+            },
+            {
+              "heroId": 9,
+              "name": "Akai"
+            },
+            {
+              "heroId": 80,
+              "name": "Guinevere"
+            },
+            {
+              "heroId": 119,
+              "name": "Novaria"
+            },
+            {
+              "heroId": 76,
+              "name": "Faramis"
+            },
+            {
+              "heroId": 48,
+              "name": "Diggie"
+            },
+            {
+              "heroId": 20,
+              "name": "Lolita"
+            },
+            {
+              "heroId": 54,
+              "name": "Jawhead"
+            },
+            {
+              "heroId": 6,
+              "name": "Tigreal"
+            },
+            {
+              "heroId": 111,
+              "name": "Edith"
+            },
+            {
+              "heroId": 51,
+              "name": "Helcurt"
+            },
+            {
+              "heroId": 55,
+              "name": "Angela"
+            },
+            {
+              "heroId": 34,
+              "name": "Estes"
+            },
+            {
+              "heroId": 112,
+              "name": "Floryn"
+            },
+            {
+              "heroId": 3,
+              "name": "Saber"
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "tier": "SOLID",
+          "heroes": [
+            {
+              "heroId": 32,
+              "name": "Johnson"
+            },
+            {
+              "heroId": 75,
+              "name": "Kadita"
+            },
+            {
+              "heroId": 87,
+              "name": "Baxia"
+            },
+            {
+              "heroId": 24,
+              "name": "Natalia"
+            },
+            {
+              "heroId": 90,
+              "name": "Silvanna"
+            },
+            {
+              "heroId": 27,
+              "name": "Sun"
+            },
+            {
+              "heroId": 57,
+              "name": "Valir"
+            },
+            {
+              "heroId": 29,
+              "name": "Ruby"
+            }
+          ]
+        },
+        {
+          "rank": 5,
+          "tier": "SITUATIONAL",
+          "heroes": [
+            {
+              "heroId": 16,
+              "name": "Zilong"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "heroes": [
+    {
+      "heroId": 81,
+      "name": "Esmeralda",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "BEST",
+      "tierRank": 0
+    },
+    {
+      "heroId": 59,
+      "name": "Uranus",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 4,
+      "name": "Alice",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 22,
+      "name": "Freya",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 99,
+      "name": "Barats",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 128,
+      "name": "Kalea",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 108,
+      "name": "Aulus",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 103,
+      "name": "Paquito",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 127,
+      "name": "Lukas",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 120,
+      "name": "Arlott",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 93,
+      "name": "Atlas",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 19,
+      "name": "Minotaur",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 123,
+      "name": "Cici",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 82,
+      "name": "Terizla",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 88,
+      "name": "Masha",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 37,
+      "name": "Lapu-Lapu",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 72,
+      "name": "Thamuz",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 95,
+      "name": "Yu Zhong",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 106,
+      "name": "Phoveus",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 131,
+      "name": "Sora",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 104,
+      "name": "Gloo",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 49,
+      "name": "Hylos",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 92,
+      "name": "Carmilla",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 85,
+      "name": "Dyrroth",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 29,
+      "name": "Ruby",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 70,
+      "name": "Belerick",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 97,
+      "name": "Benedetta",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 111,
+      "name": "Edith",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 28,
+      "name": "Alpha",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 80,
+      "name": "Guinevere",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 9,
+      "name": "Akai",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 26,
+      "name": "Chou",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 118,
+      "name": "Joy",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 110,
+      "name": "Valentina",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 116,
+      "name": "Julian",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 77,
+      "name": "Badang",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 98,
+      "name": "Khaleed",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 35,
+      "name": "Hilda",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 83,
+      "name": "X.Borg",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 2,
+      "name": "Balmond",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 64,
+      "name": "Aldous",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 78,
+      "name": "Khufra",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 41,
+      "name": "Gatotkaca",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 27,
+      "name": "Sun",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 58,
+      "name": "Martis",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 113,
+      "name": "Yin",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 54,
+      "name": "Jawhead",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 87,
+      "name": "Baxia",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 74,
+      "name": "Minsitthar",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "SITUATIONAL",
+      "tierRank": 5
+    },
+    {
+      "heroId": 45,
+      "name": "Argus",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "SITUATIONAL",
+      "tierRank": 5
+    },
+    {
+      "heroId": 90,
+      "name": "Silvanna",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "SITUATIONAL",
+      "tierRank": 5
+    },
+    {
+      "heroId": 16,
+      "name": "Zilong",
+      "laneId": 1,
+      "lane": "EXP Lane",
+      "tier": "SITUATIONAL",
+      "tierRank": 5
+    },
+    {
+      "heroId": 133,
+      "name": "Hirara",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "BEST",
+      "tierRank": 0
+    },
+    {
+      "heroId": 122,
+      "name": "Nolan",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "BEST",
+      "tierRank": 0
+    },
+    {
+      "heroId": 108,
+      "name": "Aulus",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "BEST",
+      "tierRank": 0
+    },
+    {
+      "heroId": 17,
+      "name": "Fanny",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 103,
+      "name": "Paquito",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 126,
+      "name": "Suyou",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 4,
+      "name": "Alice",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 28,
+      "name": "Alpha",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 80,
+      "name": "Guinevere",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 30,
+      "name": "Yi Sun-shin",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 67,
+      "name": "Leomord",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 3,
+      "name": "Saber",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 109,
+      "name": "Aamon",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 21,
+      "name": "Hayabusa",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 69,
+      "name": "Hanzo",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 84,
+      "name": "Ling",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 42,
+      "name": "Harley",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 117,
+      "name": "Fredrinn",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 127,
+      "name": "Lukas",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 47,
+      "name": "Lancelot",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 118,
+      "name": "Joy",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 87,
+      "name": "Baxia",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 99,
+      "name": "Barats",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 2,
+      "name": "Balmond",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 9,
+      "name": "Akai",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 72,
+      "name": "Thamuz",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 11,
+      "name": "Bane",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 33,
+      "name": "Cyclops",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 92,
+      "name": "Carmilla",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 39,
+      "name": "Roger",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 22,
+      "name": "Freya",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 83,
+      "name": "X.Borg",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 85,
+      "name": "Dyrroth",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 56,
+      "name": "Gusion",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 63,
+      "name": "Selena",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 24,
+      "name": "Natalia",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 73,
+      "name": "Harith",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 27,
+      "name": "Sun",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 8,
+      "name": "Karina",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 116,
+      "name": "Julian",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 7,
+      "name": "Alucard",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 94,
+      "name": "Popol and Kupa",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 113,
+      "name": "Yin",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 51,
+      "name": "Helcurt",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 58,
+      "name": "Martis",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 50,
+      "name": "Zhask",
+      "laneId": 4,
+      "lane": "Jungle",
+      "tier": "SITUATIONAL",
+      "tierRank": 5
+    },
+    {
+      "heroId": 125,
+      "name": "Zhuxin",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "BEST",
+      "tierRank": 0
+    },
+    {
+      "heroId": 71,
+      "name": "Kimmy",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "BEST",
+      "tierRank": 0
+    },
+    {
+      "heroId": 15,
+      "name": "Eudora",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 86,
+      "name": "Lylia",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 91,
+      "name": "Cecilion",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 110,
+      "name": "Valentina",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 57,
+      "name": "Valir",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 63,
+      "name": "Selena",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 25,
+      "name": "Kagura",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 101,
+      "name": "Yve",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 23,
+      "name": "Gord",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 129,
+      "name": "Zetian",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 96,
+      "name": "Luo Yi",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 119,
+      "name": "Novaria",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 52,
+      "name": "Pharsa",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 38,
+      "name": "Vexana",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 14,
+      "name": "Rafaela",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 75,
+      "name": "Kadita",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 76,
+      "name": "Faramis",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 46,
+      "name": "Odette",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 115,
+      "name": "Xavier",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 66,
+      "name": "Vale",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 36,
+      "name": "Aurora",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 68,
+      "name": "Lunox",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 42,
+      "name": "Harley",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 55,
+      "name": "Angela",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 33,
+      "name": "Cyclops",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 26,
+      "name": "Chou",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 56,
+      "name": "Gusion",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 105,
+      "name": "Beatrix",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 61,
+      "name": "Chang'e",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 5,
+      "name": "Nana",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 11,
+      "name": "Bane",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 50,
+      "name": "Zhask",
+      "laneId": 2,
+      "lane": "Mid Lane",
+      "tier": "SITUATIONAL",
+      "tierRank": 5
+    },
+    {
+      "heroId": 22,
+      "name": "Freya",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "BEST",
+      "tierRank": 0
+    },
+    {
+      "heroId": 130,
+      "name": "Obsidia",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 103,
+      "name": "Paquito",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 123,
+      "name": "Cici",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 65,
+      "name": "Claude",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 26,
+      "name": "Chou",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 108,
+      "name": "Aulus",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 31,
+      "name": "Moskov",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 13,
+      "name": "Clint",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 12,
+      "name": "Bruno",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 1,
+      "name": "Miya",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 81,
+      "name": "Esmeralda",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 73,
+      "name": "Harith",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 105,
+      "name": "Beatrix",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 71,
+      "name": "Kimmy",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 114,
+      "name": "Melissa",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 100,
+      "name": "Brody",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 121,
+      "name": "Ixia",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 79,
+      "name": "Granger",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 60,
+      "name": "Hanabi",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 107,
+      "name": "Natan",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 74,
+      "name": "Minsitthar",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 40,
+      "name": "Karrie",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 97,
+      "name": "Benedetta",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 27,
+      "name": "Sun",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 53,
+      "name": "Lesley",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 43,
+      "name": "Irithel",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 131,
+      "name": "Sora",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 29,
+      "name": "Ruby",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 127,
+      "name": "Lukas",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 80,
+      "name": "Guinevere",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 68,
+      "name": "Lunox",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 39,
+      "name": "Roger",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 94,
+      "name": "Popol and Kupa",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 18,
+      "name": "Layla",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 89,
+      "name": "Wanwan",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "SITUATIONAL",
+      "tierRank": 5
+    },
+    {
+      "heroId": 45,
+      "name": "Argus",
+      "laneId": 5,
+      "lane": "Gold Lane",
+      "tier": "SITUATIONAL",
+      "tierRank": 5
+    },
+    {
+      "heroId": 132,
+      "name": "Marcel",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "BEST",
+      "tierRank": 0
+    },
+    {
+      "heroId": 128,
+      "name": "Kalea",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "BEST",
+      "tierRank": 0
+    },
+    {
+      "heroId": 88,
+      "name": "Masha",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "BEST",
+      "tierRank": 0
+    },
+    {
+      "heroId": 93,
+      "name": "Atlas",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "BEST",
+      "tierRank": 0
+    },
+    {
+      "heroId": 102,
+      "name": "Mathilda",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 41,
+      "name": "Gatotkaca",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 14,
+      "name": "Rafaela",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 92,
+      "name": "Carmilla",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 49,
+      "name": "Hylos",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 104,
+      "name": "Gloo",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 62,
+      "name": "Kaja",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 19,
+      "name": "Minotaur",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "GREAT",
+      "tierRank": 1
+    },
+    {
+      "heroId": 78,
+      "name": "Khufra",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 124,
+      "name": "Chip",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 77,
+      "name": "Badang",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 98,
+      "name": "Khaleed",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 44,
+      "name": "Grock",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 35,
+      "name": "Hilda",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 26,
+      "name": "Chou",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 70,
+      "name": "Belerick",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "VERY GOOD",
+      "tierRank": 2
+    },
+    {
+      "heroId": 10,
+      "name": "Franco",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 63,
+      "name": "Selena",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 9,
+      "name": "Akai",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 80,
+      "name": "Guinevere",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 119,
+      "name": "Novaria",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 76,
+      "name": "Faramis",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 48,
+      "name": "Diggie",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 20,
+      "name": "Lolita",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 54,
+      "name": "Jawhead",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 6,
+      "name": "Tigreal",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 111,
+      "name": "Edith",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 51,
+      "name": "Helcurt",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 55,
+      "name": "Angela",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 34,
+      "name": "Estes",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 112,
+      "name": "Floryn",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 3,
+      "name": "Saber",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "GOOD",
+      "tierRank": 3
+    },
+    {
+      "heroId": 32,
+      "name": "Johnson",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 75,
+      "name": "Kadita",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 87,
+      "name": "Baxia",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 24,
+      "name": "Natalia",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 90,
+      "name": "Silvanna",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 27,
+      "name": "Sun",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 57,
+      "name": "Valir",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 29,
+      "name": "Ruby",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "SOLID",
+      "tierRank": 4
+    },
+    {
+      "heroId": 16,
+      "name": "Zilong",
+      "laneId": 3,
+      "lane": "Roam",
+      "tier": "SITUATIONAL",
+      "tierRank": 5
+    }
+  ]
+}
