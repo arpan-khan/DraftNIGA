@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DraftNIGA</string>
+    <string name="overlay_channel">DraftNIGA overlay</string>
+    <string name="overlay_channel_desc">Floating draft panel</string>
+</resources>
